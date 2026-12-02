@@ -22,7 +22,7 @@ Pro Teams Zuweisung ein Dokument, **im PDF Format**
 - Beschreibt, was ihr gemacht habt. Speziell Kommandos und Attribute oder vorgangsweisen.
 - Muss in der Übung etwas ausgeführt werden, dann muss dies auch in der Ausgabe enthalten sein.
   - Die Ausgaben sind **vorzugsweise als Text** dabei. Es sind aber auch Screenshots erlaubt.
-  - Sind mehere Ausführungen notwendig sind sie dokumentiert.
+  - Sind mehrere Ausführungen notwendig sind sie dokumentiert.
   - Die Ausgaben sollen kurz analysiert werden.
 - Wird KI verwendet, soll dies im Bericht vermerkt werden, wo dies der Fall war.
 
